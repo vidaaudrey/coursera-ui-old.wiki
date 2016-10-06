@@ -1,5 +1,5 @@
 ## Reset
-We use Reboot. Here is an [medium article][medium-reboot-article] why Reboot is revolutionary.
+We use Reboot. Here is a [medium article][medium-reboot-article] why Reboot is revolutionary.
 
 - [ ] Reset [Reboot](http://v4-alpha.getbootstrap.com/content/reboot/)
 - [ ] Colors
