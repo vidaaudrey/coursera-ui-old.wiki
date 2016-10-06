@@ -1,4 +1,3 @@
-# Utilities
 ## Reset
 We use Reboot. Here is an [medium article][medium-reboot-article] why Reboot is revolutionary.
 
