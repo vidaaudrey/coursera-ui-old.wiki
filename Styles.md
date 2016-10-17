@@ -1,7 +1,7 @@
 
 Besides basic css reset, grids and utility classes, there are 3 types of styles:
 ### 1. Static style
-It is handled by [aphrodite][aphrodite] and [airbnb withStyles][with-styles] .
+It is handled by [aphrodite][aphrodite] and airbnb [withStyles][with-styles] .
 ```
 export default withStyles(({color, gradient}) => ({
   Avatar: {
@@ -50,4 +50,4 @@ This also assumes that we normally only need to change the root element style of
 
 
 [aphrodite]: https://github.com/Khan/aphrodite
-[with-styles]: (https://github.com/airbnb/react-with-styles)
+[with-styles]: https://github.com/airbnb/react-with-styles
